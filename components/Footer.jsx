@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="bg-surface-container-highest dark:bg-inverse-surface w-full py-16">
+    <footer className="bg-surface-container-highest dark:bg-inverse-surface w-full py-12">
       <div className="grid grid-cols-1 md:grid-cols-5 gap-gutter px-margin-desktop max-w-container-max mx-auto">
         <div className="flex flex-col gap-4 md:col-span-2 pr-8">
           <span className="font-headline-lg text-headline-lg font-black text-primary dark:text-primary-fixed">ASAD</span>

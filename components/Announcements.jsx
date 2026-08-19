@@ -7,11 +7,11 @@ export default function Announcements() {
       </div>
       <div className="flex flex-col gap-6">
         <div className="border-b border-outline-variant/30 pb-6">
-          <span className="font-label-caps text-label-caps text-secondary mb-2 block">17 AUG</span>
+          <span className="font-label-caps text-label-caps text-black mb-2 block">17 AUG</span>
           <p className="font-body-md font-bold text-on-surface">Quarterly Volunteer Interview Registration Open.</p>
         </div>
         <div className="border-b border-outline-variant/30 pb-6">
-          <span className="font-label-caps text-label-caps text-secondary mb-2 block">12 AUG</span>
+          <span className="font-label-caps text-label-caps text-black mb-2 block">12 AUG</span>
           <p className="font-body-md font-bold text-on-surface">New Volunteer Applications Now Open.</p>
         </div>
         <a

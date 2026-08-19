@@ -16,6 +16,14 @@ html {
   clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
 }
 
+/* Hide scrollbar for horizontal card carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

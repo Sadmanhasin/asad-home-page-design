@@ -1,53 +1,111 @@
+const steps = [
+  {
+    number: "01",
+    tag: "JOIN",
+    title: "Start With a Purpose",
+    description: "Become part of a community of young people who want to create meaningful change.",
+  },
+  {
+    number: "02",
+    tag: "EXPLORE",
+    title: "Find Where You Belong",
+    description: "Choose from Education, Charity, Blood Bank, Nature & Environment, Sports, Culture, Photography and more.",
+  },
+  {
+    number: "03",
+    tag: "EXPERIENCE",
+    title: "Get Your Hands to Work",
+    description: "Take part in real projects, campaigns, events and community initiatives—not just meetings.",
+  },
+  {
+    number: "04",
+    tag: "GROW",
+    title: "Learn Beyond the Classroom",
+    description: "Develop communication, teamwork, leadership, event management and problem-solving skills through real experience.",
+  },
+  {
+    number: "05",
+    tag: "LEAD",
+    title: "Turn Ideas Into Impact",
+    description: "Take responsibility, lead initiatives and create something that makes a difference.",
+  },
+];
+
 export default function VolunteerJourney() {
   return (
-    <section className="py-16 md:py-20 bg-surface-container-high px-margin-mobile md:px-margin-desktop">
+    <section className="py-10 md:py-14 bg-surface-container-high px-margin-mobile md:px-margin-desktop overflow-hidden">
       <div className="max-w-container-max mx-auto">
-        <div className="text-center mb-10">
-          <h2 className="font-headline-lg text-headline-lg text-primary">Your Volunteer Journey</h2>
-          <p className="font-body-lg text-body-lg text-on-surface-variant mt-2 max-w-2xl mx-auto">
-            From your first application to becoming an active member of the movement.
-          </p>
+        <div className="text-center mb-14 md:mb-20">
+          <h2 className="font-headline-lg text-[26px] md:text-[32px] font-bold text-primary">Your Volunteer Journey</h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
-          {/* Line connecting steps (desktop only) */}
-          <div className="hidden md:block absolute top-[40px] left-[10%] right-[10%] h-[2px] bg-outline-variant/50 z-0"></div>
-          {/* Step 1 */}
-          <div className="flex flex-col items-center text-center relative z-10 group">
-            <div className="w-20 h-20 rounded-full bg-surface border-4 border-primary flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 shadow-sm">
-              <span className="font-headline-md text-primary">1</span>
-            </div>
-            <h3 className="font-headline-md text-[20px] text-primary mb-2">Apply &amp; Pay 30 BDT</h3>
-            <button className="mt-2 bg-primary text-on-primary font-label-caps text-[12px] px-6 py-2 rounded-DEFAULT hover:bg-primary-container transition-colors duration-200">
-              Apply Now
-            </button>
+
+        {/* Desktop: horizontal road with alternating cards */}
+        <div className="hidden md:block relative h-[320px]">
+          <div className="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-3 bg-on-surface-variant/20 rounded-full">
+            <div
+              className="absolute inset-0 top-1/2 -translate-y-1/2 h-0.5 border-t-2 border-dashed border-surface"
+              aria-hidden="true"
+            ></div>
           </div>
-          {/* Step 2 */}
-          <div className="flex flex-col items-center text-center relative z-10 group mt-6 md:mt-0">
-            <div className="w-20 h-20 rounded-full bg-surface border-4 border-outline-variant flex items-center justify-center mb-4 group-hover:border-primary transition-colors duration-300 shadow-sm">
-              <span className="font-headline-md text-on-surface-variant group-hover:text-primary transition-colors">2</span>
-            </div>
-            <h3 className="font-headline-md text-[20px] text-primary mb-2">Interview &amp; Shortlist</h3>
+          <div className="grid grid-cols-5 h-full relative">
+            {steps.map((step, i) => {
+              const isAbove = i % 2 === 0;
+              return (
+                <div key={step.number} className="relative flex flex-col items-center justify-center">
+                  <div className="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-md text-[15px] shadow-md shrink-0 z-10">
+                    {step.number}
+                  </div>
+                  <div
+                    className={`absolute left-1/2 -translate-x-1/2 w-[85%] text-center px-1 ${
+                      isAbove ? "bottom-[calc(50%+32px)]" : "top-[calc(50%+32px)]"
+                    }`}
+                  >
+                    <span className="font-label-caps text-[11px] text-secondary tracking-widest">
+                      {step.number} — {step.tag}
+                    </span>
+                    <h3 className="font-headline-md text-[17px] text-primary mt-1 mb-2">{step.title}</h3>
+                    <p className="font-body-md text-[12px] text-on-surface-variant">{step.description}</p>
+                  </div>
+                </div>
+              );
+            })}
           </div>
-          {/* Step 3 */}
-          <div className="flex flex-col items-center text-center relative z-10 group mt-6 md:mt-0">
-            <div className="w-20 h-20 rounded-full bg-surface border-4 border-outline-variant flex items-center justify-center mb-4 group-hover:border-primary transition-colors duration-300 shadow-sm overflow-hidden p-1">
-              <img
-                alt="Official Conversion"
-                className="w-full h-full object-cover rounded-full"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtGc2613al1tES55Qa16yOb0ywMqk_nF4jLc1BgyTka0PxaGtULD8ZHt7L4oQGLG8gSK9Y89UakPxudawqHw_-BQO55nWDBlWoimkJlCbd1H8l6FNCcEcoNgsitZhk86BeF4IXb-a9u1cHOdbRc1WGno012gnpl_lB1KeDvKCe2Iw0yqlJnpCVSCO-3wNZGS7EfR8XtTi8ikhTApeJ_MfjGHvpY1LcmdFLudBiWfMr1hNswct3KNR_"
-              />
-            </div>
-            <h3 className="font-headline-md text-[20px] text-primary mb-2">Official Conversion</h3>
+        </div>
+
+        {/* Mobile: vertical road */}
+        <div className="md:hidden relative pl-14">
+          <div className="absolute left-6 top-0 bottom-0 w-3 bg-on-surface-variant/20 rounded-full">
+            <div className="absolute inset-0 left-1/2 -translate-x-1/2 w-0.5 border-l-2 border-dashed border-surface" aria-hidden="true"></div>
           </div>
-          {/* Step 4 */}
-          <div className="flex flex-col items-center text-center relative z-10 group mt-6 md:mt-0">
-            <div className="w-20 h-20 rounded-full bg-surface border-4 border-outline-variant flex items-center justify-center mb-4 group-hover:border-primary transition-colors duration-300 shadow-sm">
-              <span className="font-headline-md text-on-surface-variant group-hover:text-primary transition-colors">4</span>
-            </div>
-            <h3 className="font-headline-md text-[20px] text-primary mb-2">Serve &amp; Rank Up</h3>
-            <p className="font-body-md text-[12px] text-on-surface-variant mt-2 max-w-[200px]">
-              New Volunteer → Active Volunteer → Contributor → Leader
-            </p>
+          <div className="flex flex-col gap-10">
+            {steps.map((step) => (
+              <div key={step.number} className="relative">
+                <div className="absolute -left-14 top-0 w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-md text-[15px] shadow-md z-10">
+                  {step.number}
+                </div>
+                <span className="font-label-caps text-[11px] text-secondary tracking-widest">
+                  {step.number} — {step.tag}
+                </span>
+                <h3 className="font-headline-md text-[17px] text-primary mt-1 mb-2">{step.title}</h3>
+                <p className="font-body-md text-[13px] text-on-surface-variant">{step.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="text-center mt-16 md:mt-20">
+          <p className="font-headline-md text-[20px] md:text-[24px] text-primary italic">
+            &quot;You Join as a Volunteer. You Grow Into a Leader.&quot;
+          </p>
+          <div className="mt-6 flex items-center justify-center gap-2 flex-wrap">
+            <span className="font-body-md text-on-surface-variant text-[15px]">Ready to start your journey?</span>
+            <a
+              href="#"
+              className="font-label-caps text-label-caps text-primary flex items-center gap-1 hover:gap-2 transition-all duration-300"
+            >
+              <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+              Join ASAD
+            </a>
           </div>
         </div>
       </div>
