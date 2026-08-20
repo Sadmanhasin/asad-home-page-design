@@ -393,7 +393,7 @@ export default function AboutPage() {
             <div className="mt-8">
               <p className="font-headline-md text-[16px] text-white">Md Sadman Hasin Khan Jahen</p>
               <p className="font-body-md text-[14px] text-white/70 mt-1">Founder</p>
-              <p className="font-body-md text-[14px] text-white/70">ASAD</p>
+              <p className="font-body-md text-[14px] text-white/70">Amar Somoy, Amar Desh</p>
             </div>
           </div>
           <div className="relative h-[300px] md:h-[440px] flex items-end justify-center lg:justify-end">
