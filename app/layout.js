@@ -34,7 +34,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="bg-background text-on-surface font-body-md antialiased selection:bg-primary selection:text-on-primary">
         <Navbar />
-        <main className="pt-[104px]">{children}</main>
+        <main className="pt-[73px]">{children}</main>
         <Footer />
       </body>
     </html>

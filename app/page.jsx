@@ -26,7 +26,7 @@ export default function Home() {
       {/* 4. FEATURED PROJECTS */}
       <FeaturedProjects />
       {/* 5. UPCOMING PROJECTS + ANNOUNCEMENTS */}
-      <section id="announcements" className="py-10 md:py-12 bg-surface-container-low px-margin-mobile md:px-margin-desktop scroll-mt-[104px]">
+      <section id="announcements" className="py-10 md:py-12 bg-surface-container-low px-margin-mobile md:px-margin-desktop scroll-mt-[73px]">
         <div className="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12">
           <UpcomingProjects />
           <Announcements />

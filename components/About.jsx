@@ -2,7 +2,7 @@ import BangladeshMap from "@/components/BangladeshMap";
 
 export default function About() {
   return (
-    <section id="about" className="py-6 md:py-8 bg-surface-container-low scroll-mt-[104px]">
+    <section id="about" className="py-6 md:py-8 bg-surface-container-low scroll-mt-[73px]">
       <div className="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-6 md:mb-8">
           <div className="relative grid grid-cols-2 gap-3 md:gap-4 max-w-[320px] md:max-w-[480px] mx-auto lg:mx-0">

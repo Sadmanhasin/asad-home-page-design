@@ -323,7 +323,7 @@ export default function AboutPage() {
 
       {/* COMMITTEE */}
       <Reveal>
-        <section id="committee" className="py-8 md:py-10 bg-surface px-margin-mobile md:px-margin-desktop scroll-mt-[104px]">
+        <section id="committee" className="py-8 md:py-10 bg-surface px-margin-mobile md:px-margin-desktop scroll-mt-[73px]">
           <div className="max-w-container-max mx-auto">
             <div className="text-center mb-10">
               <span className="font-label-caps text-label-caps text-secondary tracking-widest uppercase">2026 – 2027</span>

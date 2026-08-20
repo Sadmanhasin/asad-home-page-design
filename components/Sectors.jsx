@@ -81,7 +81,7 @@ export default function Sectors() {
   const goTo = (i) => setIndex(mod(i, sectors.length));
 
   return (
-    <section id="sectors" className="py-10 md:py-14 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto scroll-mt-[104px]">
+    <section id="sectors" className="py-10 md:py-14 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto scroll-mt-[73px]">
       <div className="mb-10">
         <h2 className="font-headline-lg text-[26px] md:text-[32px] font-bold text-primary text-center">Find where you belong.</h2>
         <p className="font-body-lg text-body-lg text-on-surface-variant mt-2 text-center">Different interests. One movement.</p>
