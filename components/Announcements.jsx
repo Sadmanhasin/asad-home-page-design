@@ -16,7 +16,7 @@ export default function Announcements() {
         </div>
         <a
           className="mt-2 font-label-caps text-label-caps text-primary flex items-center gap-2 hover:gap-4 transition-all duration-300 w-fit"
-          href="#"
+          href="/announcements"
         >
           View All Announcements
           <span className="material-symbols-outlined text-[16px]">arrow_forward</span>

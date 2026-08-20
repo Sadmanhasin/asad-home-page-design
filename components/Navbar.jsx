@@ -4,10 +4,10 @@ import { useState } from "react";
 
 const links = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/#about" },
+  { label: "About", href: "/about" },
   { label: "Sectors", href: "/#sectors" },
   { label: "Activities", href: "/activities" },
-  { label: "Announcements", href: "/#announcements" },
+  { label: "Announcements", href: "/announcements" },
 ];
 
 export default function Navbar() {

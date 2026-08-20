@@ -88,6 +88,15 @@ module.exports = {
         "headline-lg": ["40px", { lineHeight: "48px", fontWeight: "700" }],
         "display-mobile": ["48px", { lineHeight: "52px", letterSpacing: "-0.01em", fontWeight: "800" }],
       },
+      keyframes: {
+        float: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-4px)" },
+        },
+      },
+      animation: {
+        float: "float 8s ease-in-out infinite",
+      },
     },
   },
   plugins: [],

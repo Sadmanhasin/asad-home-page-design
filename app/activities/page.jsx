@@ -1,4 +1,4 @@
-import { sectorColorClass } from "@/lib/sectorColors";
+import ActivitiesFilter from "@/components/ActivitiesFilter";
 
 export const metadata = {
   title: "Activities - ASAD",
@@ -58,48 +58,6 @@ const pastEvents = [
   },
 ];
 
-function EventCard({ event, isPast }) {
-  return (
-    <div className="flex flex-col bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group">
-      <div className="relative overflow-hidden bg-surface-container-high h-[200px]">
-        <img
-          src={event.image}
-          alt={event.name}
-          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-        />
-        <span
-          className={`absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-3 py-1.5 rounded-DEFAULT font-label-caps text-[11px] tracking-widest uppercase ${sectorColorClass(
-            event.sector
-          )}`}
-        >
-          {event.sector}
-        </span>
-        {!isPast && (
-          <span className="absolute top-3 right-3 inline-flex items-center gap-1.5 bg-secondary text-on-secondary px-3 py-1.5 rounded-DEFAULT">
-            <span className="w-1.5 h-1.5 bg-on-secondary rounded-full animate-pulse"></span>
-            <span className="font-label-caps text-[10px]">{event.status}</span>
-          </span>
-        )}
-      </div>
-      <div className="p-5 flex flex-col flex-1">
-        <div className="flex gap-4 items-start mb-3">
-          <div className="flex flex-col items-center justify-center bg-surface-container-low border border-outline-variant rounded-DEFAULT w-16 h-16 shrink-0">
-            <span className="font-headline-md text-[18px] text-primary leading-none">{event.date.day}</span>
-            <span className="font-label-caps text-[9px] text-on-surface-variant">{event.date.month}</span>
-          </div>
-          <h3 className="font-headline-md text-[17px] text-primary pt-1">{event.name}</h3>
-        </div>
-        {event.location && (
-          <p className="font-body-md text-on-surface-variant text-[13px] flex items-center gap-1 mb-2">
-            <span className="material-symbols-outlined text-[15px]">location_on</span> {event.location}
-          </p>
-        )}
-        <p className="font-body-md text-on-surface-variant text-[13px] flex-grow">{event.description}</p>
-      </div>
-    </div>
-  );
-}
-
 export default function ActivitiesPage() {
   return (
     <>
@@ -109,27 +67,7 @@ export default function ActivitiesPage() {
         </div>
       </section>
 
-      <section className="py-10 md:py-14 bg-surface px-margin-mobile md:px-margin-desktop">
-        <div className="max-w-container-max mx-auto">
-          <h2 className="font-headline-lg text-[22px] md:text-[26px] font-bold text-primary mb-6">Upcoming</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-            {upcomingEvents.map((event) => (
-              <EventCard key={event.name} event={event} isPast={false} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-10 md:py-14 bg-surface-container-low px-margin-mobile md:px-margin-desktop">
-        <div className="max-w-container-max mx-auto">
-          <h2 className="font-headline-lg text-[22px] md:text-[26px] font-bold text-primary mb-6">Past Events</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-            {pastEvents.map((event) => (
-              <EventCard key={event.name} event={event} isPast={true} />
-            ))}
-          </div>
-        </div>
-      </section>
+      <ActivitiesFilter upcomingEvents={upcomingEvents} pastEvents={pastEvents} />
     </>
   );
 }
