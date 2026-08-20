@@ -36,12 +36,6 @@ export default function ProjectSpotlight() {
               </li>
             ))}
           </ul>
-          <a
-            href="#"
-            className="inline-block mt-6 bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded-DEFAULT hover:bg-primary-container transition-all duration-200"
-          >
-            Donate to Project For Green Campus
-          </a>
         </div>
         <div className="grid grid-cols-2 gap-2">
           {stats.map((stat) => (
