@@ -32,9 +32,13 @@ html {
   background: #fcf9f8;
 }
 ::-webkit-scrollbar-thumb {
-  background: #004d34;
+  background: #6b1a1a;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #006747;
+  background: #e0a72e;
+}
+
+html {
+  scrollbar-color: #6b1a1a #fcf9f8;
 }
