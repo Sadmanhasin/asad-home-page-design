@@ -327,7 +327,7 @@ export default function AboutPage() {
           <div className="max-w-container-max mx-auto">
             <div className="text-center mb-10">
               <span className="font-label-caps text-label-caps text-secondary tracking-widest uppercase">2026 – 2027</span>
-              <h2 className="font-headline-lg text-[26px] md:text-[32px] font-bold text-primary mt-2">Our Committee</h2>
+              <h2 className="font-headline-lg text-[26px] md:text-[32px] font-bold text-primary mt-2">Executive Committee</h2>
             </div>
 
             {/* Desktop: all 4 in one row, Chairman's card larger */}
